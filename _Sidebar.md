@@ -1,4 +1,4 @@
-[Getting Started](home)
+[ng-edu](home)
 
 [Components](components)
 

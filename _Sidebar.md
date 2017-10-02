@@ -1,4 +1,4 @@
-[Getting Started](getting-started)
+[Getting Started](home)
 
 [Components](components)
 

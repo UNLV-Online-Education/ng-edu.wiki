@@ -1,4 +1,4 @@
-[ng-edu](home)
+[Overview & Installation](home)
 
 [Components](components)
 

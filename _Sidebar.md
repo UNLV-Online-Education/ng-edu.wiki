@@ -1,6 +1,6 @@
 [Overview & Installation](home)
 
-[Component Usage](components)
+Components:
 
 * [Flashcards](flashcards)
 * [Interactive Text](interactive-text)

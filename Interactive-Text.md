@@ -24,7 +24,7 @@ Pass JSON data into the component through the [data] attribute. Example:
           "before": "The text before ",
           "clickable": "the clickable text ",
           "after": "and the text that comes after.",
-          "oeQuiz": {
+          "eduQuiz": {
             "sets": [
               {
                 "intro": "Provide the correct answers for all questions.",
@@ -77,7 +77,7 @@ Pass JSON data into the component through the [data] attribute. Example:
 | before | no | string | | This is the text that appears before the clickable text. |
 | clickable | no | string | | This is the text that, when clicked, will either immediately mark the exercise as "complete" or open a [quiz](quiz) in the sidebar. The quiz must be completed with 100% correctness for the exercise to be marked "complete."  |
 | after | no | string | | This is the text that appears after the clickable text. |
-| oeQuiz | no | Object | | This is the data used for the Quiz that opens in the sidebar. See [Quiz](quiz) docs for more documentation. |
+| eduQuiz | no | Object | | This is the data used for the Quiz that opens in the sidebar. See [Quiz](quiz) docs for more documentation. |
 | states | no | Object | | This configures the incomplete and complete states of each exercise. |
 | incomplete, complete | no | Object | | |
 | highlight | no | boolean | false | This determines whether or not the clickable text is highlighted in the incomplete and complete states. |

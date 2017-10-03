@@ -5,7 +5,7 @@ Import the Interactive Text module.  If you are using Angular CLI, you would put
 import { InteractiveTextModule } from 'ng2-edu';
 ```
 
-You can now place the Flashcards component anywhere in your HTML:
+Place the Interactive Text component anywhere in your HTML:
 
 ```
 <oe-interactive-text [data]="localData" *ngIf="localData"></oe-interactive-text>
@@ -21,9 +21,9 @@ Pass JSON data into the component through the [data] attribute. Example:
     {
       "exercises": [
         {
-          "before": "The",
-          "clickable": "The",
-          "after": "The",
+          "before": "The text before ",
+          "clickable": "the clickable text ",
+          "after": "and the text that comes after.",
           "states": {
             "incomplete": {
               "highlight": true
@@ -44,11 +44,12 @@ Pass JSON data into the component through the [data] attribute. Example:
 |-|-|-|-|-|
 | paragraphs | yes | Array | | |
 | exercises | yes | Array | | |
-| before | yes | Object | | |
-| clickable | no | string | | |
-| after | no | string | | |
-| states | no | Object | | |
+| before | no | string | | This is the text that appears before the clickable text. |
+| clickable | no | string | | This is the text that, when clicked, will either immediately mark the exercise as "complete" or open a [quiz](quiz) in the sidebar. The quiz must be completed with 100% correctness for the exercise to be marked "complete."  |
+| after | no | string | | This is the text that appears after the clickable text. |
+| oeQuiz | no | Object | | This is the data used for the Quiz that opens in the sidebar. See [Quiz](quiz) docs for more documentation. |
+| states | no | Object | | This configures the incomplete and complete states of each exercise. |
 | incomplete, complete | no | Object | | |
-| highlight | no | boolean | false | |
-| replacement | no | boolean | false | |
+| highlight | no | boolean | false | This determines whether or not the clickable text is highlighted in the incomplete and complete states. |
+| replacement | no | string | | This is the text that will replace the clickable text once the exercise is in the complete state. |
 

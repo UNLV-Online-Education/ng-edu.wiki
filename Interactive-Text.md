@@ -24,6 +24,36 @@ Pass JSON data into the component through the [data] attribute. Example:
           "before": "The text before ",
           "clickable": "the clickable text ",
           "after": "and the text that comes after.",
+          "oeQuiz": {
+            "sets": [
+              {
+                "intro": "Provide the correct answers for all questions.",
+                "randomOrder": true,
+                "questions": [
+                  {
+                    "question": "What is the correct answer?",
+                    "answers": [
+                      {
+                        "text": "Correct",
+                        "correct": true
+                      },
+                      {
+                        "text": "Incorrect 1"
+                      },
+                      {
+                        "text": "Incorrect 2"
+                      },
+                      {
+                        "text": "Incorrect 3"
+                      }
+                    ],
+                    "feedback": "Question feedback."
+                  }
+                ]
+              }
+            ],
+            "feedback": "Quiz feedback."
+          },
           "states": {
             "incomplete": {
               "highlight": true

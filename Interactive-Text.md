@@ -2,13 +2,13 @@
 Import the Interactive Text module.  If you are using Angular CLI, you would put this code in your app.module.ts:
 
 ```
-import { InteractiveTextModule } from 'ng2-edu';
+import { InteractiveTextModule } from 'ng-edu';
 ```
 
 Place the Interactive Text component anywhere in your HTML:
 
 ```
-<oe-interactive-text [data]="localData" *ngIf="localData"></oe-interactive-text>
+<edu-interactive-text [data]="localData" *ngIf="localData"></edu-interactive-text>
 ```
 
 ## Data

@@ -2,7 +2,7 @@
 Import the Layer Toggle module.  If you are using Angular CLI, you would put this code in your app.module.ts:
 
 ```
-import { LayerToggleModule } from 'ng2-edu';
+import { LayerToggleModule } from 'ng-edu';
 ```
 
 Place the Layer Toggle controls and display components anywhere in your HTML:

@@ -2,13 +2,13 @@
 Import the Flashcard module.  If you are using Angular CLI, you would put this code in your app.module.ts:
 
 ```
-import { FlashcardModule } from 'ng2-edu';
+import { FlashcardModule } from 'ng-edu';
 ```
 
 You can now place the Flashcards component anywhere in your HTML:
 
 ```
-<oe-flashcards [data]="localData" *ngIf="localData"></oe-flashcards>
+<edu-flashcards [data]="localData" *ngIf="localData"></edu-flashcards>
 ```
 
 ## Data

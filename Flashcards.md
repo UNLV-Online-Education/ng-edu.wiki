@@ -8,7 +8,7 @@ import { FlashcardModule } from 'ng-edu';
 You can now place the Flashcards component anywhere in your HTML:
 
 ```
-<edu-flashcards [data]="localData" *ngIf="localData"></edu-flashcards>
+<edu-flashcards [data]="yourData" *ngIf="yourData"></edu-flashcards>
 ```
 
 ## Data

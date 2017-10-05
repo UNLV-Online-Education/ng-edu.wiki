@@ -48,5 +48,5 @@ Pass JSON data into the component through the [data] attribute. Example:
 | image | no | string | | The path to an image you want on the card. |
 | alt | no | string | | The alt text for the image. |
 | html | no | string | | Use custom HTML in addition to or in lieu of the above for custom formatting of content. |
-| disableCentering | no | boolean | false | The vertical centering of the card content is switched on and off with this property. If you have a lot of content on one side of the card, setting this to true will enable a scrollbar and prevent the top and bottom of the content from being clipped by the boundaries of the card. |
+| disableCentering | no | boolean | false | This disables the vertical centering of the card content. If you have a lot of content on one side of the card, setting this to true will enable a scrollbar on the content div and prevent the top and bottom of the content from being clipped by the boundaries of the card. |
 

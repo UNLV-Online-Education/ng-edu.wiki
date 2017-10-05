@@ -8,7 +8,7 @@ import { InteractiveTextModule } from 'ng-edu';
 Place the Interactive Text component anywhere in your HTML:
 
 ```
-<edu-interactive-text [data]="localData" *ngIf="localData"></edu-interactive-text>
+<edu-interactive-text [data]="yourData" *ngIf="yourData"></edu-interactive-text>
 ```
 
 ## Data

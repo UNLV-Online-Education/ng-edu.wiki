@@ -8,5 +8,5 @@ Component styles are minimal and easily customizable with CSS.
 ## Installation
 ng-edu is available on npm:
 ```bash
-npm install ng2-edu --save
+npm install ng-edu --save
 ```

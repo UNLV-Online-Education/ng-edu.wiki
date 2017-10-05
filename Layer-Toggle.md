@@ -8,8 +8,8 @@ import { LayerToggleModule } from 'ng-edu';
 Place the Layer Toggle controls and display components anywhere in your HTML:
 
 ```
-<edu-layer-toggle-display [data]="localData" *ngIf="localData"></edu-layer-toggle-display>
-<edu-layer-toggle-controls [data]="localData" *ngIf="localData"></edu-layer-toggle-controls>
+<edu-layer-toggle-display [data]="yourData" *ngIf="yourData"></edu-layer-toggle-display>
+<edu-layer-toggle-controls [data]="yourData" *ngIf="yourData"></edu-layer-toggle-controls>
 ```
 
 ## Data

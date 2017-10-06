@@ -1,6 +1,6 @@
-[Overview & Installation](home)
+__[Overview & Installation](home)__
 
-Component Usage:
+__Component Usage__:
 * [Flashcards](flashcards)
 * [Interactive Text](interactive-text)
 * [Layer Toggle](layer-toggle)

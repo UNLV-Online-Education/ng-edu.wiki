@@ -28,9 +28,13 @@ Pass JSON data into the component through the [data] attribute. Example:
       "questions": [
         {
           "question": "Which choice is correct?",
+          "image": "assets/images/goat.jpg",
+          "alt": "a goat",
           "answers": [
             {
-              "text": "Incorrect 1"
+              "text": "Incorrect 1",
+              "image": "assets/images/goat2.jpg",
+              "alt": "another goat",
             },
             {
               "text": "Incorrect 2"
@@ -77,6 +81,8 @@ Pass JSON data into the component through the [data] attribute. Example:
 | oneSetAtATime | no | boolean | false | If true, will display the quiz one set at a time. |
 | questions | yes | Array | | |
 | question | no | string | | The question text. |
+| image | no | string | | A path to an image. Can be added to questions and answer choices. |
+| alt | no | string | | The image alt text. |
 | type | no | string | | This can be set to "checkbox" in the case that you want a checkbox question type that has only one correct answer.  Otherwise the question type will be automatically determined based on the number of correct answers.  |
 | answers | yes | Array | | |
 | text | yes | string | | The answer text. |

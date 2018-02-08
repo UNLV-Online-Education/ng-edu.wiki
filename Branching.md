@@ -1,1 +1,52 @@
-.
+## Usage
+Import the Branching module.  If you are using Angular CLI, you would put this code in your app.module.ts:
+
+```
+import { BranchingModule } from 'ng-edu';
+```
+
+You can now place the Branching component anywhere in your HTML:
+
+```
+<edu-branching [data]="yourData" *ngIf="yourData"></edu-flashcards>
+```
+
+## Data
+### Structure
+Pass JSON data into the component through the [data] attribute. Example:
+
+```
+[
+  "shuffle": true,
+  "cards": [
+    {
+      "front": {
+        "text": "Front text goes here.",
+        "image": "assets/images/example.jpg",
+        "alt": "This is an example image",
+        "html": "<p><em>Some html!</em></p>",
+        "disableCentering": false
+      },
+      "back": {
+        "text": "Back text goes here.",
+        "image": "assets/images/example.jpg",
+        "alt": "This is an example image",
+        "html": "<p><em>Some html!</em></p>",
+        "disableCentering": true
+      }
+    }
+  ]
+}
+```
+### Properties
+| Name | Required | Type | Default | Description |
+|-|-|-|-|-|
+| shuffle | no | boolean | false | Shuffles the card order if set to `true`. |
+| cards | yes | Array | | |
+| front, back | yes | Object | | |
+| text | no | string | | The text on the card. |
+| image | no | string | | The path to an image you want on the card. |
+| alt | no | string | | The alt text for the image. |
+| html | no | string | | Write HTML in addition to or in lieu of the above for custom formatting of content. |
+| disableCentering | no | boolean | false | This disables the vertical centering of the card content. If you have a lot of content on one side of the card, setting this to true will enable a scrollbar on the content div and prevent the top and bottom of the content from being clipped by the boundaries of the card. |
+
